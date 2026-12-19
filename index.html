@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Junjie Zhou, Ph.D. student at The University of Osaka. Research on recommender systems, cloud computing, and smart contract security.">
+<meta name="description" content="Junjie Zhou, Ph.D. student in Multimedia Engineering at The University of Osaka. Research interests include recommender systems, data mining, and blockchain.">
 <title>Junjie Zhou · The University of Osaka</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23182d51' d='M1 1H15V12H10V14H13V15H3V14H6V12H1Z'/%3E%3Cpath fill='%2379ddff' d='M2 2H14V10H2Z'/%3E%3Cpath fill='%23182d51' d='M5 4H6V6H5ZM10 4H11V6H10ZM6 7H10V8H6Z'/%3E%3C/svg%3E">
 <style>
@@ -52,13 +52,17 @@ nav a[aria-current]::after{content:"";position:absolute;left:0;right:0;height:3p
 .square [data-art]{width:21px}
 #menu{display:none}
 .intro{position:relative;background:var(--sky);border-bottom:2px solid var(--edge);isolation:isolate;overflow:hidden}
-.landscape{position:absolute;z-index:-1;right:0;bottom:0;height:100%;width:max(75%,935px);max-width:100%;pointer-events:none;mask-image:linear-gradient(to right,transparent 0%,#0001 10%,#0006 25%,#000e 43%,black 52%)}
+.landscape{position:absolute;z-index:-1;right:0;bottom:0;height:100%;width:100%;pointer-events:none;mask-image:linear-gradient(to right,transparent 0%,#0001 10%,#0006 25%,#000e 43%,black 52%)}
+@media(min-width:761px) and (max-width:1649px){
+ /* Anchor the castle near the right quarter as the biography reflows. */
+ .landscape{right:22%;transform:translateX(30%);width:auto;aspect-ratio:2.6;max-width:112%;mask-image:linear-gradient(to right,transparent 28%,#0001 36%,#0003 43%,black 57%)}
+}
 .landscape img,.landscape canvas{width:100%;height:100%;position:absolute;inset:0}
 .landscape img{object-fit:fill}
 .landscape .night{opacity:0;transition:opacity .38s}
 [data-theme=night] .night{opacity:1}
 #scene{image-rendering:pixelated}
-.intro-inner{display:flex;align-items:center;min-height:clamp(350px,27.75vw,435px);padding-block:43px 47px}
+.intro-inner{display:flex;align-items:center;min-height:clamp(350px,27.75vw,435px);padding-block:34px 39px}
 .bio{width:51%;max-width:565px}
 .name-line{gap:13px}
 #portrait{width:85px;height:85px;border-radius:6px;object-fit:cover;border:2px solid var(--edge);box-shadow:3px 3px var(--shadow);margin-right:6px}
@@ -68,12 +72,14 @@ h1{font:700 clamp(58px,5.65vw,82px)/1.05 var(--pixel);letter-spacing:-.045em;tex
 .dot{padding-inline:3px}
 .position a,.paper-title a:hover,.summary a{color:var(--blue)}
 .position a:hover,.summary a:hover,.foot a:not(.back):hover{text-decoration:underline;text-underline-offset:4px}
-.blurb{max-width:516px;font-size:17px;line-height:1.65;font-weight:450;text-wrap:pretty}
-.social{gap:14px;margin-top:25px;flex-wrap:wrap}
+.blurb{font-size:16.5px;line-height:1.52;font-weight:450;text-wrap:pretty}
+.blurb p+p{margin-top:10px}
+.social{gap:12px;margin-top:22px;flex-wrap:wrap}
+.social .btn{padding-inline:11px;gap:7px;white-space:nowrap}
 .btn{min-height:42px;gap:9px;padding:8px 15px;background:var(--paper);color:var(--ink);font-weight:700;font-size:15px;line-height:1.3;border:2px solid var(--edge);box-shadow:3px 3px var(--shadow);border-radius:5px;justify-content:center;transition:transform .15s,box-shadow .15s}
 .btn.primary{color:#fff;background:var(--fill)}
 .btn.primary [data-icon=mail]{width:19px}
-.btn [data-art=orcid]{width:19px}
+.btn [data-art=github],.btn [data-art=orcid]{width:19px}
 .btn [data-icon=external]{width:13px;margin-left:-3px}
 .scene-controls{position:absolute;gap:9px;right:max(calc((100vw - 1320px)/2),2.5%);bottom:21px}
 .location,.pause{background:color-mix(in srgb,var(--paper) 94%,transparent);border:1.5px solid var(--edge);border-radius:4px;box-shadow:2px 2px var(--shadow);color:var(--ink);height:32px}
@@ -200,9 +206,10 @@ footer{border-top:2px solid var(--edge);background:var(--paper)}
 @media(min-width:1650px){.landscape{width:min(73%,1370px)}}
 @media(max-width:1150px){
  .wrap{width:90%}.intro-inner{padding-block:38px 44px}
- .bio{width:52%}.blurb{font-size:16px}.landscape{width:80%;mask-image:linear-gradient(to right,transparent 0%,#0001 21%,#0004 34%,black 55%)}
+ .bio{width:52%}.blurb{font-size:16px}
  .paper{padding:18px}.paper-body{gap:21px}.tag{font-size:12px}
- .record{gap:23px}.social{gap:11px}.btn{padding:8px 13px}
+ .record{gap:23px}.social{gap:10px}.btn{padding:8px 13px}
+ .social .btn{font-size:14px;padding-inline:10px;gap:6px}
 }
 @media(max-width:930px){
  :root{--bar:65px}
@@ -211,11 +218,14 @@ footer{border-top:2px solid var(--edge);background:var(--paper)}
  .intro-inner{min-height:342px;padding-block:30px 40px}
  h1{font-size:54px}.name-line{gap:8px}.name-star{width:34px}#portrait{width:65px;height:65px}
  .position{font-size:16.5px}.bio{width:55%}.social{gap:10px}.social .btn{font-size:14px;padding-inline:10px;gap:6px;min-height:39px}
- .blurb{font-size:15.5px;max-width:95%}.landscape{width:805px;max-width:none;right:-11%;mask-image:linear-gradient(to right,transparent 4%,#0001 26%,#0004 40%,black 58%)}
+ .blurb{font-size:15.5px}
  .paper-body{grid-template-columns:205px minmax(0,1fr)}.paper-actions{margin-top:13px}.authors{font-size:14.5px}
  .thumb span{font-size:12px;padding-inline:8px}
  .heading{font-size:34px}.heading [data-art]{width:35px}
  .foot{gap:15px}
+}
+@media(min-width:761px) and (max-width:1000px){
+ .landscape{right:20%;height:min(100%,max(46vw,80%));width:118%;max-width:none;mask-image:linear-gradient(to right,transparent 34%,#0003 47%,black 60%),linear-gradient(to bottom,transparent,black 15%);mask-composite:intersect}
 }
 @media(max-width:760px){
  :root{--bar:62px}
@@ -228,7 +238,7 @@ footer{border-top:2px solid var(--edge);background:var(--paper)}
  h1{font-size:clamp(45px,10.8vw,66px)}
  .position{font-size:clamp(16px,3.3vw,19px);margin:8px 0 11px}
  .blurb{max-width:555px;font-size:16px;line-height:1.55}
- .social{margin-top:19px;gap:13px}
+ .social{margin-top:19px}
  .landscape{bottom:0;width:125%;height:auto;aspect-ratio:2.7;right:0;mask-image:linear-gradient(to bottom,transparent 0%,black 26%)}
  .scene-controls{bottom:13px;right:5.5%;gap:8px}.pause{height:31px;width:31px}
  .location{height:30px;font-size:11px;gap:6px}
@@ -250,17 +260,26 @@ footer{border-top:2px solid var(--edge);background:var(--paper)}
  .foot a[href^="mailto"]{grid-column:1/-1;grid-row:2}.foot #edit{grid-column:1;grid-row:3;margin-left:0}.foot .back{grid-column:2;grid-row:1}
  #bib{padding:16px}.bibfoot{gap:10px;justify-content:space-between}.bibfoot .btn{font-size:13px;padding-inline:9px}
 }
+@media(min-width:761px) and (max-width:1020px),(max-width:540px){
+ .social .btn [data-icon=external]{display:none}
+ .social .btn{padding-inline:6px;gap:5px}
+}
 @media(max-width:439px){
  .paper-title{font-size:18.5px;line-height:1.38;letter-spacing:-.4px}
  .venue{width:100%;margin-bottom:3px}
  .paper-actions{gap:8px 17px}
- .social{gap:10px}.social .btn{padding-inline:9px;font-size:13.5px}
- .social .btn [data-icon=external]{display:none}
+ .social{gap:8px}.social .btn{padding-inline:6px;font-size:13.5px}
+ .social .btn [data-art],.social .btn.primary [data-icon=mail]{width:16px}
  .position{letter-spacing:-.55px;font-size:15.5px}.dot{padding:0}
  .bio:has(#portrait:not([hidden])) h1{font-size:9vw}.bio:has(#portrait:not([hidden])) .name-star{display:none}
 }
+@media(max-width:409px){
+ .social .btn{flex:1 0 auto;padding-inline:4px}
+ .social .btn [data-icon=mail],.social .btn [data-icon=school]{display:none}
+}
 @media(max-width:370px){
- .blurb{font-size:15px}.brand{font-size:20px}.social .btn{font-size:12.5px;padding-inline:7px;gap:4px}.social .btn [data-art=orcid],.social .btn.primary [data-icon=mail]{width:15px}
+ .blurb{font-size:15px}.brand{font-size:20px}.social .btn{font-size:13px}
+ .social .btn span{display:none}
  .filters button{padding-inline:12px}.paper-actions{gap:6px 14px}.paper-actions>button,.paper-actions>a{font-size:13px}
  .position{font-size:14px}.name-star{width:27px}
 }
@@ -515,9 +534,14 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <h1 id="myname">Junjie Zhou</h1><span data-art="spark" class="name-star"></span>
         </div>
         <p class="position">Ph.D. Student <span class="dot">·</span> <a href="https://www.osaka-u.ac.jp/en" target="_blank" rel="noopener noreferrer">The University of Osaka</a></p>
-        <p class="blurb">I study how recommender systems learn from user interactions and social ties. I also use graph learning to optimize microservice deployment and detect smart contract vulnerabilities.</p>
+        <div class="blurb">
+          <p>I’m pursuing a Ph.D. in Multimedia Engineering under the supervision of Prof. Yihong Zhang. My research focuses on recommender systems, data mining, and blockchain.</p>
+          <p>I completed a joint master’s program in software engineering offered by Northeastern University in China and The University of Texas at Arlington in the United States. My master’s advisor was Prof. Xiangguo Zhao.</p>
+          <p>In my free time, I enjoy watching Chinese donghua and Japanese anime, traveling, and playing basketball and other ball sports.</p>
+        </div>
         <div class="social">
           <a class="btn primary" href="mailto:zhou.junjie@ist.osaka-u.ac.jp" title="zhou.junjie@ist.osaka-u.ac.jp"><span data-icon="mail"></span>Email</a>
+          <a class="btn" href="https://github.com/JunjieZ0119" target="_blank" rel="noopener noreferrer"><span data-art="github"></span>GitHub<span data-icon="external"></span></a>
           <a class="btn" href="https://orcid.org/0009-0009-6178-6928" target="_blank" rel="noopener noreferrer"><span data-art="orcid"></span>ORCID<span data-icon="external"></span></a>
           <a class="btn" href="https://mmde-lab.github.io/webpage/member-e/" target="_blank" rel="noopener noreferrer"><span data-icon="school"></span>Hara Lab<span data-icon="external"></span></a>
         </div>
@@ -632,6 +656,7 @@ const artwork = (()=>{
   path('M5 10h1v1h2v1h5v-1h2v-1h1v4h-2v1H8v-1H5z','#365abe')+path('M10 6h5v1h4v8h-1V8h-4V7h-4z',yellow)+rect(18,14,2,2,yellow)),
  pin:svg(14,17,path('M4 0h6v1h2v2h1v6h-1v2h-1v1h-1v2H9v1H8v2H6v-2H5v-1H4v-2H3v-1H2V9H1V3h1V1h2z')+
   path('M4 1h6v1h2v7h-1v1h-1v2H9v1H8v2H6v-2H5v-1H4v-2H3V9H2V3h1V2h1z','#ff687b')+rect(5,4,4,4,outline)+rect(6,5,2,2,white)),
+ github:'<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 0a12 12 0 0 0-3.8 23.38c.6.12.82-.24.82-.57l-.02-2.25c-3.36.75-4.05-1.41-4.05-1.41-.56-1.4-1.35-1.77-1.35-1.77-1.1-.75.08-.73.08-.73 1.22.09 1.86 1.25 1.86 1.25 1.08 1.86 2.83 1.32 3.52 1 .1-.79.42-1.33.77-1.64-2.7-.3-5.52-1.36-5.52-6.02 0-1.34.47-2.42 1.25-3.27-.13-.3-.55-1.53.12-3.18 0 0 1-.33 3.32 1.24a11.5 11.5 0 0 1 6 0c2.32-1.57 3.32-1.24 3.32-1.24.67 1.65.25 2.88.12 3.18.78.85 1.25 1.93 1.25 3.27 0 4.66-2.82 5.72-5.52 6.02.44.39.8 1.14.8 2.25l-.01 3.3c0 .33.22.69.82.57A12 12 0 0 0 12 0Z"/></svg>',
  orcid:'<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#9cc431"/><circle cx="9" cy="8.5" r="1.65" fill="white"/><path d="M9 12v12m5-15h3.5a7.5 7.5 0 010 15H14z" fill="none" stroke="white" stroke-width="2.5"/></svg>'
  };
 })();
